@@ -1,0 +1,1 @@
+[Deutsch (de)](https://wiki.freepascal.org/BGRABitmap/de) │ [english (en)](https://wiki.freepascal.org/BGRABitmap) │ [español (es)](https://wiki.freepascal.org/BGRABitmap/es) │ [français (fr)](https://wiki.freepascal.org/BGRABitmap/fr) │ [русский (ru)](https://wiki.freepascal.org/BGRABitmap/ru) │ [中文（中国大陆）‎ (zh_CN)](https://wiki.freepascal.org/BGRABitmap/zh_CN)
